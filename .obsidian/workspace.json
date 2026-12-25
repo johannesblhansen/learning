@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "e3c03e76b0126415",
+        "id": "940f0d1d742c2c2c",
         "type": "tabs",
         "children": [
           {
-            "id": "65816b7842ac37ee",
+            "id": "6120d8f0c42da477",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "javacode/rest/basic-rest-app/README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "README"
             }
           }
         ]
@@ -37,7 +44,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -74,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 436.5
+    "width": 323.8125
   },
   "right": {
     "id": "141e5abaacaf8600",
@@ -160,18 +169,34 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c2d98c62b2b7d4e2",
+  "active": "6120d8f0c42da477",
   "lastOpenFiles": [
-    "Untitled.base",
-    "Untitled 1.base",
+    "javacode/multithreading/error-handling/sedtyUdac",
+    "javacode/rest/basic-rest-app/pom.xml~",
+    "javacode/rest/docker-compose.yaml~",
+    "notes/Diary and Todo/Booklist.md",
+    "javacode/kafka/kafka/README.md",
+    "javacode/kafka/kafka/kafka-producer/README.md",
+    "javacode/frontend/show-notifications-frontend/README.md",
     "README.md",
-    "notes/AI/Code with Tim tools he uses vid.md",
+    "notes/docker/images and containers/Images and containers.md",
+    "notes/docker/Docker.md",
+    "notes/docker/What is Docker.md",
     "notes/AI/AI.md",
+    "notes/AI/Code with Tim tools he uses vid.md",
+    "Pasted image 20260920103825.png",
+    "Pasted image 20260815214033.png",
+    "Pasted image 20260815211334.png",
+    "Pasted image 20260425084206.png",
+    "events/sommerhus med camilla.canvas",
+    "events/Legoland.canvas",
+    "Untitled 1.base",
+    "events",
+    "Untitled.base",
     "Java Programming.md",
     "notes/linux/Tools.md",
     "notes/security/Https.md",
     "notes/wsl/WSL 2.md",
-    "notes/Diary and Todo/Booklist.md",
     "notes/Diary and Todo/Open questions.md",
     "notes/Diary and Todo/Want to explore TODO.md",
     "notes/docker/docker compose/Docker Compose.md",
@@ -181,32 +206,19 @@
     "docker-services/postgres/readme.md",
     "docker-services/readme.md",
     "docker-services/postgres",
-    "notes/docker/Docker.md",
     "notes/docker/homegrown examples/simple rest app/Dockerizing a simple app.md",
     "notes/docker/manage image and containers/Managing images and containers (Docker CLI).md",
     "notes/docker/manage image and containers/Example3. Interactive mode.md",
-    "notes/docker/images and containers/Images and containers.md",
-    "notes/docker/What is Docker.md",
     "notes/Java coding examples/Spring/Spring Backend Connector Project.md",
     "docker-services/kafka-ui/README.md",
     "notes/Java coding examples/Spring/Spring REST service.md",
     "javacode/frontend/show-notifications-frontend/README.md~",
-    "javacode/frontend/show-notifications-frontend/README.md",
-    "javacode/kafka/spring-kafka/basic-kafka-producer/README.md",
-    "javacode/rest/basic-rest-app/README.md",
-    "javacode/rest/basic-rest-app/target/classes/dk/johannes/basic_rest_app/BasicRestController.class",
-    "javacode/rest/basic-rest-app/src/main/java/dk/johannes/basic_rest_app/BasicRestController.java~",
-    "javacode/rest/basic-rest-app/target/classes/dk/johannes/basic_rest_app/AsyncRestGetter.class",
     "notes/git/gitignore/settings/img_1.png",
     "notes/git/gitignore/settings/img.png",
     "notes/kubernetes/images/Pasted image 20240706115434.png",
     "notes/GRPC/images/Pasted image 20240723203038.png",
     "notes/GRPC/images/Pasted image 20240722090459.png",
     "notes/GRPC/images/Pasted image 20240721114150.png",
-    "notes/GRPC/images/Pasted image 20240720120650.png",
-    "notes/GRPC/images/Pasted image 20240720120013.png",
-    "javacode/multithreading/error-handling/Pasted image 20240713222310.png",
-    "notes/Concurrency (Java)/images/Pasted image 20240713230650.png",
     "Untitled.canvas",
     "notes/docker/TestingCanvas.canvas"
   ]
