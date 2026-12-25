@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "javacode/rest/basic-rest-app/README.md",
+                "file": "notes/Concurrency (Java)/Resource Sharing.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Resource Sharing"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "virtual",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,7 +79,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -169,8 +170,17 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "6120d8f0c42da477",
+  "active": "9887dc61bc3665e4",
   "lastOpenFiles": [
+    "javacode/rest/basic-rest-app/seddx6dfW",
+    "javacode/rest/basic-rest-app/src/main/java/dk/johannes/basic_rest_app/AsyncRestGetter.java~",
+    "javacode/rest/producer-service/Dockerfile~",
+    "javacode/rest/basic-rest-app/Dockerfile~",
+    "javacode/multithreading/error-handling/README.md",
+    "notes/Concurrency (Java)/Resource Sharing.md",
+    "notes/Concurrency (Java)/The Problems.md",
+    "notes/Concurrency (Java)/The Theory.md",
+    "javacode/rest/basic-rest-app/README.md",
     "javacode/multithreading/error-handling/sedtyUdac",
     "javacode/rest/basic-rest-app/pom.xml~",
     "javacode/rest/docker-compose.yaml~",
@@ -201,18 +211,9 @@
     "notes/Diary and Todo/Want to explore TODO.md",
     "notes/docker/docker compose/Docker Compose.md",
     "javacode/grpc/grpc-client/grpc-client.iml~",
-    "javacode/grpc/grpc-server/grpc-server.iml~",
-    "docker-services/postgres/readme.md~",
     "docker-services/postgres/readme.md",
     "docker-services/readme.md",
-    "docker-services/postgres",
     "notes/docker/homegrown examples/simple rest app/Dockerizing a simple app.md",
-    "notes/docker/manage image and containers/Managing images and containers (Docker CLI).md",
-    "notes/docker/manage image and containers/Example3. Interactive mode.md",
-    "notes/Java coding examples/Spring/Spring Backend Connector Project.md",
-    "docker-services/kafka-ui/README.md",
-    "notes/Java coding examples/Spring/Spring REST service.md",
-    "javacode/frontend/show-notifications-frontend/README.md~",
     "notes/git/gitignore/settings/img_1.png",
     "notes/git/gitignore/settings/img.png",
     "notes/kubernetes/images/Pasted image 20240706115434.png",

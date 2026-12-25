@@ -5,7 +5,7 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
-import org.springframework.web.client.RestTemplate;
+import org.springframework.web.client.RestClient;
 
 @Slf4j
 @RestController
@@ -16,6 +16,7 @@ public class BasicRestController {
 //    private String myEnvThingString;
 
     private final AsyncRestGetter asyncRestGetter;
+    private final RestClient restClient = RestClient.create();
 
     public BasicRestController(AsyncRestGetter asyncRestGetter) {
         this.asyncRestGetter = asyncRestGetter;
@@ -24,12 +25,12 @@ public class BasicRestController {
     @GetMapping("/hello")
     public ResponseEntity<String> getHello(){
   //      System.out.println(myEnvThingString);
-        RestTemplate restTemplate = new RestTemplate();
         //The my-producer-container is the url to be used inside a docker container, not used when starting directly on the machine
-//        ResponseEntity<String> forEntity = restTemplate.getForEntity("http://my-producer-container:8085/getSomething", String.class); //Todo make property
-        ResponseEntity<String> forEntity = restTemplate.getForEntity("http://localhost:8085/getSomething", String.class);
-
-        String body = forEntity.getBody();
+        String body = restClient.get()
+                .uri("http://my-producer-container:8085/getSomething") //Todo make property
+//                .uri("http://localhost:8085/getSomething")
+                .retrieve()
+                .body(String.class);
 
         return ResponseEntity.ok("Hello from in here and response from producer is: " + body);
     }
